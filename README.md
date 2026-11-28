@@ -17,8 +17,6 @@ All times are Beijing time (UTC+8).
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Thu Nov 26 – 28 | [WISE2026 Business Kings Conference / WISE2026 商业之王大会](https://wise.36kr.com/wise-2026-nov) | Tongming Lake Convention Center, Yizhuang, Beijing / 北京亦庄通明湖会展中心 | startup, ai | ZH |  |
-| Fri Nov 27 – 28 | [Embedded C Programming Workshop / 嵌入式C语言高质量编程实战技术高级研修班](https://mp.weixin.qq.com/s/jkCN36cny2biCr4Gwe5mKA) | Beijing; exact venue not announced / 北京，具体会场未公布 | hardware |  | ¥3,990 per person / 每人3990元 |
 | Tue Dec 1 – 3 | [2026 AI+ Industry Ecosystem Conference / 2026（第二届）“人工智能+”产业生态大会](https://ievnt.com/94013/sign/6243) | Zhongguancun Exhibition Center Conference Center, Haidian / 北京市海淀区中关村展示中心会议中心 | ai | ZH |  |
 
 ### Next 30 days
