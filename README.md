@@ -22,12 +22,12 @@ All times are Beijing time (UTC+8).
 | Sat Dec 12 | [PyTorch Day China 2026 / PyTorch 中国开发者日](https://pytorch.org/blog/final-call-for-proposals-pytorch-day-china-2026/) | Alibaba Beijing Chaoyang Science and Technology Park / 阿里巴巴北京朝阳科技园 | ai, open-source, hardware |  |  |
 | Sat Dec 12, 13:30-20:00 | [AAIF Beijing Inaugural Meetup & 1st Anniversary / AAIF 北京首届 Meetup 暨成立一周年庆祝酒会](https://luma.com/43j4ovh8) | K-Space, Zhongguancun Innovation Way, Haidian / 中关村创业大街氪空间 | ai, open-source | ZH/EN | Free / 免费 |
 | Sun Dec 13, 09:50-17:30 | [AMD AI DevDay Beijing / AMD AI 开发者日全球巡回活动 · 北京站](https://amdbj.bagevent.io/) | Jinyu Sheraton Hotel, Dongcheng / 北京金隅喜来登大酒店 | ai, hardware | ZH | Free / 免费 |
+| Tue Dec 15 – 16 | [China AI Agent Conference 2026 (Beijing) / 2026中国AI智能体大会（北京站）](https://agenticaicon.zhidx.com/2026beijing/) | Renaissance Beijing Capital Hotel (Fuli Wanli Hotel), Beijing / 北京富力万丽酒店 | ai | ZH |  |
 
 ### Next 30 days
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Tue Dec 15 – 16 | [China AI Agent Conference 2026 (Beijing) / 2026中国AI智能体大会（北京站）](https://agenticaicon.zhidx.com/2026beijing/) | Renaissance Beijing Capital Hotel (Fuli Wanli Hotel), Beijing / 北京富力万丽酒店 | ai | ZH |  |
 | Fri Dec 18 – 19 | [AICon Beijing 2026 / 全球人工智能开发与应用大会 北京站](https://aicon.infoq.cn/202612/beijing/) | Crowne Plaza New Yunnan Hotel, Beijing / 北京新云南皇冠假日酒店 | ai | ZH |  |
 | Fri Dec 18 – 21 | [CSAI 2026: Computer Science and Artificial Intelligence / 第十届计算机科学与人工智能国际会议](https://www.csai.org/) | Beijing, China / 中国北京 | ai, data, security | EN | Listener / 听众: ¥1800; student / 学生: ¥1600; onsite fees higher / 现场注册另计 |
 | Fri Dec 18 – 20 | [Jinyi Hackathon 2026: Wenmai Xinsheng / 锦衣黑客松·文脉新生](https://hack123.henryht.sh/en/h/jinyi-hackathon-wenmai-2026) | Beijing (venue announced after registration) / 北京（报名后通知） | ai, gaming | ZH | Free / 免费 |
