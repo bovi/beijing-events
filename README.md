@@ -17,7 +17,6 @@ All times are Beijing time (UTC+8).
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Fri Dec 18 – 21 | [CSAI 2026: Computer Science and Artificial Intelligence / 第十届计算机科学与人工智能国际会议](https://www.csai.org/) | Beijing, China / 中国北京 | ai, data, security | EN | Listener / 听众: ¥1800; student / 学生: ¥1600; onsite fees higher / 现场注册另计 |
 | Sat Dec 26 | [AI Maker Summit 2026 Beijing / AI Maker Summit 2026 北京站](https://aimakersummit.com/2026/beijing) | Crowne Plaza Beijing Chaoyang U-Town / 北京朝阳悠唐皇冠假日酒店 | ai, startup |  | Advertised discount / 官网优惠票: ¥399; ticket tiers vary / 票档以购票页为准 |
 
 ### Next 30 days
