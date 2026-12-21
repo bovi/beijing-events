@@ -683,6 +683,23 @@ DESCRIPTION:Two-day conference on digital engineering: digital manufactur
 CATEGORIES:other
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-19-meckup-beijing-hackathon-2027-meckup-2027@beijing-events
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270124
+SUMMARY:MeckUP Beijing Hackathon 2027 / MeckUP 北京机器人黑客松 2
+ 027
+LOCATION:Beijing (venue TBA) / 北京（场地待通知）
+URL:https://huohuahub.com/events/event-20261219-9jp0m5
+DESCRIPTION:Five-day XRP robotics training camp and regional qualifier fo
+ r grade 9-11 students\; top 20% advance to the China final at HKU.\n\nhtt
+ ps://huohuahub.com/events/event-20261219-9jp0m5\n\nMore Beijing tech even
+ ts / 更多北京科技活动: https://github.com/bovi/beijing-events\nAd
+ d an event / 添加活动: https://github.com/bovi/beijing-events/issues/
+ new?template=new-event.yml
+CATEGORIES:hardware,ai
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tritonnext-2027-tech-conference-2027-tritonnext@beijing-ev
  ents
 DTSTAMP:20270123T000000Z

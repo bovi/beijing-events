@@ -27,6 +27,7 @@ All times are Beijing time (UTC+8).
 | Thu Jan 14, 2027, 09:30-17:00 | [2027 Google Cloud Going Global Summit / 2027 Google Cloud 出海峰会](https://gcp.infoq.cn/summit/index.html) | Beijing / 北京 | cloud, ai, startup | ZH |  |
 | Sat Jan 16, 2027 – 17 | [2nd China International AI+ Action Conference / 第二届中国国际人工智能+行动大会](https://www.keyaction.net/ai-action-2027.html) | China National Convention Center, Beijing / 北京·国家会议中心 | ai | ZH/EN |  |
 | Sat Jan 16, 2027 – 17 | [Digital Engineering and Science Conference (DESC 2027) / 数字工程与科学会议](https://idea-global.net/DESCConference/info.aspx?itemid=858) | Beijing Chen Mao Hong Xiang Hotel, Haidian / 北京晨茂鸿祥酒店 | other | EN |  |
+| Tue Jan 19, 2027 – 23 | [MeckUP Beijing Hackathon 2027 / MeckUP 北京机器人黑客松 2027](https://huohuahub.com/events/event-20261219-9jp0m5) | Beijing (venue TBA) / 北京（场地待通知） | hardware, ai | ZH/EN | Free registration / 报名不限名额 |
 
 ### Later
 
