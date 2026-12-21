@@ -33,6 +33,7 @@ All times are Beijing time (UTC+8).
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
 | Sat Jan 23, 2027 – 24 | [TritonNext 2027 Tech Conference / 2027 TritonNext技术大会](https://www.bagevent.com/event/TritonNext2027) | Zhongguancun Conference Center, Haidian / 北京海淀区中关村国家自主创新示范区-会议中心 | ai, open-source | ZH | Free / 免费 |
+| Fri Feb 26, 2027, 10:00-20:00 | [Mamba Meets Beijing Hackathon / Mamba Meets Beijing 黑客松](https://luma.com/mamba-meets-beijing) | TBC, Beijing / 北京（地点待定） | web, ai | EN | Free / 免费 |
 <!-- EVENTS:END -->
 
 ## Add an event · 添加活动

@@ -700,4 +700,21 @@ DESCRIPTION:Open forum on AI programming languages\, AI compilers\, kerne
   https://github.com/bovi/beijing-events/issues/new?template=new-event.yml
 CATEGORIES:ai,open-source
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-mamba-meets-beijing-hackathon-mamba-meets-beijing@beijing-
+ events
+DTSTAMP:20270226T000000Z
+DTSTART:20270226T020000Z
+DTEND:20270226T120000Z
+SUMMARY:Mamba Meets Beijing Hackathon / Mamba Meets Beijing 黑客松
+LOCATION:TBC\, Beijing / 北京（地点待定）
+URL:https://luma.com/mamba-meets-beijing
+DESCRIPTION:Free one-day in-person hackathon for web developers to protot
+ ype a mini-app or AI-enhanced web feature for local users. Approval requi
+ red.\n\nhttps://luma.com/mamba-meets-beijing\n\nMore Beijing tech events 
+ / 更多北京科技活动: https://github.com/bovi/beijing-events\nAdd a
+ n event / 添加活动: https://github.com/bovi/beijing-events/issues/new
+ ?template=new-event.yml
+CATEGORIES:web,ai
+END:VEVENT
 END:VCALENDAR
