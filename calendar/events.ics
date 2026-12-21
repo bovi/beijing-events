@@ -683,6 +683,25 @@ DESCRIPTION:Two-day conference on digital engineering: digital manufactur
 CATEGORIES:other
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-2027-elastic-meetup-beijing-2027-elastic-meetup@beijing-ev
+ ents
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T053000Z
+DTEND:20270116T100000Z
+SUMMARY:2027 Elastic Meetup Beijing / 2027 Elastic Meetup 北京站
+LOCATION:Youth Vibe Haidian Student Employment & Entrepreneurship Center\
+ , Haidian / 海淀区大学生(青年)就业创业中心\, 北京市海
+ 淀区学院路街道静淑苑路全球创新社区一层
+URL:https://bbs.csdn.net/topics/620600124
+DESCRIPTION:Offline Elastic community meetup with talks on Elastic Agent 
+ Builder\, MCP/A2A agent integration and Tencent Cloud ES AI-native search
+ .\n\nhttps://bbs.csdn.net/topics/620600124\n\nMore Beijing tech events / 
+ 更多北京科技活动: https://github.com/bovi/beijing-events\nAdd an 
+ event / 添加活动: https://github.com/bovi/beijing-events/issues/new?t
+ emplate=new-event.yml
+CATEGORIES:data,ai
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-19-meckup-beijing-hackathon-2027-meckup-2027@beijing-events
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
