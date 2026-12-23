@@ -28,12 +28,12 @@ All times are Beijing time (UTC+8).
 | Sat Jan 16, 2027 – 17 | [Digital Engineering and Science Conference (DESC 2027) / 数字工程与科学会议](https://idea-global.net/DESCConference/info.aspx?itemid=858) | Beijing Chen Mao Hong Xiang Hotel, Haidian / 北京晨茂鸿祥酒店 | other | EN |  |
 | Sat Jan 16, 2027, 13:30-18:00 | [2027 Elastic Meetup Beijing / 2027 Elastic Meetup 北京站](https://bbs.csdn.net/topics/620600124) | Youth Vibe Haidian Student Employment & Entrepreneurship Center, Haidian / 海淀区大学生(青年)就业创业中心 | data, ai | ZH |  |
 | Tue Jan 19, 2027 – 23 | [MeckUP Beijing Hackathon 2027 / MeckUP 北京机器人黑客松 2027](https://huohuahub.com/events/event-20261219-9jp0m5) | Beijing (venue TBA) / 北京（场地待通知） | hardware, ai | ZH/EN | Free registration / 报名不限名额 |
+| Sat Jan 23, 2027 – 24 | [TritonNext 2027 Tech Conference / 2027 TritonNext技术大会](https://www.bagevent.com/event/TritonNext2027) | Zhongguancun Conference Center, Haidian / 北京海淀区中关村国家自主创新示范区-会议中心 | ai, open-source | ZH | Free / 免费 |
 
 ### Later
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Sat Jan 23, 2027 – 24 | [TritonNext 2027 Tech Conference / 2027 TritonNext技术大会](https://www.bagevent.com/event/TritonNext2027) | Zhongguancun Conference Center, Haidian / 北京海淀区中关村国家自主创新示范区-会议中心 | ai, open-source | ZH | Free / 免费 |
 | Fri Feb 26, 2027, 10:00-20:00 | [Mamba Meets Beijing Hackathon / Mamba Meets Beijing 黑客松](https://luma.com/mamba-meets-beijing) | TBC, Beijing / 北京（地点待定） | web, ai | EN | Free / 免费 |
 <!-- EVENTS:END -->
 
