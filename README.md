@@ -38,6 +38,7 @@ All times are Beijing time (UTC+8).
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
 | Fri Feb 26, 2027, 10:00-20:00 | [Mamba Meets Beijing Hackathon / Mamba Meets Beijing 黑客松](https://luma.com/mamba-meets-beijing) | TBC, Beijing / 北京（地点待定） | web, ai | EN | Free / 免费 |
+| Thu Mar 18, 2027 – 20 | [AI Show 2027: 3rd Beijing International AI Application & Robotics Expo / 2027第三届北京国际人工智能应用与机器人创新博览会](https://www.cndsw.com.cn/exhibition/109320.html) | China International Exhibition Center (Chaoyang Hall), Chaoyang / 中国国际展览中心朝阳馆 | ai, hardware | ZH |  |
 <!-- EVENTS:END -->
 
 ## Add an event · 添加活动

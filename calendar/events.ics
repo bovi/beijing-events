@@ -828,4 +828,24 @@ DESCRIPTION:Free one-day in-person hackathon for web developers to protot
  ?template=new-event.yml
 CATEGORIES:web,ai
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-18-ai-show-2027-3rd-beijing-international-ai-applicat@beijing
+ -events
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270321
+SUMMARY:AI Show 2027: 3rd Beijing International AI Application & Robotics
+  Expo / 2027第三届北京国际人工智能应用与机器人创新博
+ 览会
+LOCATION:China International Exhibition Center (Chaoyang Hall)\, Chaoyang
+  / 中国国际展览中心朝阳馆
+URL:https://www.cndsw.com.cn/exhibition/109320.html
+DESCRIPTION:Expo with parallel forums on AI agents\, embodied AI and huma
+ noid robots\, AI compute\, plus a Beijing robotics competition.\n\nhttps:
+ //www.cndsw.com.cn/exhibition/109320.html\n\nMore Beijing tech events / 
+ 更多北京科技活动: https://github.com/bovi/beijing-events\nAdd an 
+ event / 添加活动: https://github.com/bovi/beijing-events/issues/new?t
+ emplate=new-event.yml
+CATEGORIES:ai,hardware
+END:VEVENT
 END:VCALENDAR
