@@ -646,6 +646,25 @@ DESCRIPTION:Moore Threads' MUSA developer conference: next-gen GPU archit
 CATEGORIES:ai,hardware
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-2027-china-internet-industry-annual-conference-17t@beijing
+ -events
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:2027 China Internet Industry Annual Conference (17th) / 2027（
+ 第十七届）中国互联网产业年会
+LOCATION:Yuanwanglou Hotel\, Haidian / 北京远望楼宾馆\, 北京市
+ 海淀区北三环中路57号
+URL:https://news.qq.com/rain/a/20261130A0DZFJ00
+DESCRIPTION:One-day annual conference with main forum\, AI agent & comput
+ e forum\, Agentic Cloud forum\, exhibition and case releases. Registratio
+ n deadline was 2026-12-26.\n\nhttps://news.qq.com/rain/a/20261130A0DZFJ00
+ \n\nMore Beijing tech events / 更多北京科技活动: https://github.c
+ om/bovi/beijing-events\nAdd an event / 添加活动: https://github.com/b
+ ovi/beijing-events/issues/new?template=new-event.yml
+CATEGORIES:ai,cloud,other
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-14-2027-google-cloud-going-global-summit-2027-google@beijing-
  events
 DTSTAMP:20270114T000000Z
