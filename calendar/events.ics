@@ -627,6 +627,25 @@ DESCRIPTION:One-day summit on AI agents\, AI-native products\, harness en
 CATEGORIES:ai,startup
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-musa-developer-conference-2026-mdc-2026-musa-2026@beijing-
+ events
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261231
+SUMMARY:MUSA Developer Conference 2026 (MDC 2026) / MUSA 开发者大会 
+ 2026
+LOCATION:Zhongguancun International Innovation Center\, Haidian / 中关
+ 村国际创新中心
+URL:https://aieventnow.com/e/9f5f9621a8/
+DESCRIPTION:Moore Threads' MUSA developer conference: next-gen GPU archit
+ ecture\, upgraded software tools and libraries\, plus keynote product and
+  solution launches.\n\nhttps://aieventnow.com/e/9f5f9621a8/\n\nMore Beiji
+ ng tech events / 更多北京科技活动: https://github.com/bovi/beijin
+ g-events\nAdd an event / 添加活动: https://github.com/bovi/beijing-ev
+ ents/issues/new?template=new-event.yml
+CATEGORIES:ai,hardware
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-14-2027-google-cloud-going-global-summit-2027-google@beijing-
  events
 DTSTAMP:20270114T000000Z

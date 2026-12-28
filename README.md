@@ -13,6 +13,12 @@ Upcoming tech events in Beijing: meetups, conferences, hackathons, workshops. Ma
 All times are Beijing time (UTC+8).
 
 <!-- EVENTS:START -->
+### Next 7 days
+
+| When | Event | Where | Topics | Lang | Price |
+|---|---|---|---|---|---|
+| Tue Dec 29 – 30 | [MUSA Developer Conference 2026 (MDC 2026) / MUSA 开发者大会 2026](https://aieventnow.com/e/9f5f9621a8/) | Zhongguancun International Innovation Center, Haidian / 中关村国际创新中心 | ai, hardware | ZH | ¥68 (single day) / ¥188 (two days) |
+
 ### Next 30 days
 
 | When | Event | Where | Topics | Lang | Price |
