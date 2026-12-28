@@ -721,6 +721,25 @@ DESCRIPTION:Offline Elastic community meetup with talks on Elastic Agent
 CATEGORIES:data,ai
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-ai-memory-mini-hackathon-beijing-ai-memory-mini-ha@beijing
+ -events
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T060000Z
+DTEND:20270116T093000Z
+SUMMARY:AI Memory Mini Hackathon Beijing / AI Memory Mini Hackathon 北
+ 京站（烂摊子接力赛）
+LOCATION:Haidian District\, Beijing / 北京海淀（具体场地报名
+ 后公布）
+URL:https://www.tsalon.tech/events/ai-memory-hackathon-beijing/
+DESCRIPTION:3.5-hour mini hackathon with lightning talks\; integrate MemO
+ S persistent memory into AI projects or take over Shanghai-leg projects. 
+ ¥3\,000 prize pool.\n\nhttps://www.tsalon.tech/events/ai-memory-hackatho
+ n-beijing/\n\nMore Beijing tech events / 更多北京科技活动: https:
+ //github.com/bovi/beijing-events\nAdd an event / 添加活动: https://gi
+ thub.com/bovi/beijing-events/issues/new?template=new-event.yml
+CATEGORIES:ai,open-source
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-19-meckup-beijing-hackathon-2027-meckup-2027@beijing-events
 DTSTAMP:20270119T000000Z
 DTSTART;VALUE=DATE:20270119
