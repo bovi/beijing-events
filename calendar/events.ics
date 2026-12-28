@@ -627,6 +627,24 @@ DESCRIPTION:One-day summit on AI agents\, AI-native products\, harness en
 CATEGORIES:ai,startup
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-28-miracle-plus-open-class-fde-series-ai-to-b-deliver@beijing
+ -events
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T083000Z
+DTEND:20261228T103000Z
+SUMMARY:Miracle Plus Open Class FDE Series: AI To B Delivery / 奇绩创
+ 业公开课 FDE 系列
+LOCATION:Wudaokou\, Haidian / 五道口
+URL:https://aieventnow.com/e/c3e34b0105/
+DESCRIPTION:Talk by the FDE team lead at Jiliu Tech on taking AI from PoC
+  to business delivery\, drawing on government hotline and finance project
+ s.\n\nhttps://aieventnow.com/e/c3e34b0105/\n\nMore Beijing tech events / 
+ 更多北京科技活动: https://github.com/bovi/beijing-events\nAdd an 
+ event / 添加活动: https://github.com/bovi/beijing-events/issues/new?t
+ emplate=new-event.yml
+CATEGORIES:ai,startup
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-musa-developer-conference-2026-mdc-2026-musa-2026@beijing-
  events
 DTSTAMP:20261229T000000Z
