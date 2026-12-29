@@ -17,7 +17,6 @@ All times are Beijing time (UTC+8).
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Mon Dec 28, 16:30-18:30 | [Miracle Plus Open Class FDE Series: AI To B Delivery / 奇绩创业公开课 FDE 系列](https://aieventnow.com/e/c3e34b0105/) | Wudaokou, Haidian / 五道口 | ai, startup | ZH |  |
 | Tue Dec 29 – 30 | [MUSA Developer Conference 2026 (MDC 2026) / MUSA 开发者大会 2026](https://aieventnow.com/e/9f5f9621a8/) | Zhongguancun International Innovation Center, Haidian / 中关村国际创新中心 | ai, hardware | ZH | ¥68 (single day) / ¥188 (two days) |
 
 ### Next 30 days
