@@ -18,12 +18,12 @@ All times are Beijing time (UTC+8).
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
 | Tue Dec 29 – 30 | [MUSA Developer Conference 2026 (MDC 2026) / MUSA 开发者大会 2026](https://aieventnow.com/e/9f5f9621a8/) | Zhongguancun International Innovation Center, Haidian / 中关村国际创新中心 | ai, hardware | ZH | ¥68 (single day) / ¥188 (two days) |
+| Tue Jan 5, 2027 | [2027 China Internet Industry Annual Conference (17th) / 2027（第十七届）中国互联网产业年会](https://news.qq.com/rain/a/20261130A0DZFJ00) | Yuanwanglou Hotel, Haidian / 北京远望楼宾馆 | ai, cloud, other | ZH | Free / 免费 |
 
 ### Next 30 days
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Tue Jan 5, 2027 | [2027 China Internet Industry Annual Conference (17th) / 2027（第十七届）中国互联网产业年会](https://news.qq.com/rain/a/20261130A0DZFJ00) | Yuanwanglou Hotel, Haidian / 北京远望楼宾馆 | ai, cloud, other | ZH | Free / 免费 |
 | Thu Jan 14, 2027, 09:30-17:00 | [2027 Google Cloud Going Global Summit / 2027 Google Cloud 出海峰会](https://gcp.infoq.cn/summit/index.html) | Beijing / 北京 | cloud, ai, startup | ZH |  |
 | Sat Jan 16, 2027 – 17 | [2nd China International AI+ Action Conference / 第二届中国国际人工智能+行动大会](https://www.keyaction.net/ai-action-2027.html) | China National Convention Center, Beijing / 北京·国家会议中心 | ai | ZH/EN |  |
 | Sat Jan 16, 2027 – 17 | [Digital Engineering and Science Conference (DESC 2027) / 数字工程与科学会议](https://idea-global.net/DESCConference/info.aspx?itemid=858) | Beijing Chen Mao Hong Xiang Hotel, Haidian / 北京晨茂鸿祥酒店 | other | EN |  |
