@@ -794,6 +794,23 @@ DESCRIPTION:Five-day XRP robotics training camp and regional qualifier fo
 CATEGORIES:hardware,ai
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-21-2027-alibaba-cloud-database-summit-2027@beijing-events
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:2027 Alibaba Cloud Database Summit / 2027 阿里云数据库峰
+ 会
+LOCATION:Beijing / 北京
+URL:https://developer.aliyun.com/article/1804987
+DESCRIPTION:Annual Alibaba Cloud database summit on the Agent Native data
+  foundation\, with main forum\, sub-forums\, closed-door sessions and exh
+ ibition zone.\n\nhttps://developer.aliyun.com/article/1804987\n\nMore Bei
+ jing tech events / 更多北京科技活动: https://github.com/bovi/beij
+ ing-events\nAdd an event / 添加活动: https://github.com/bovi/beijing-
+ events/issues/new?template=new-event.yml
+CATEGORIES:data,ai,cloud
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tritonnext-2027-tech-conference-2027-tritonnext@beijing-ev
  ents
 DTSTAMP:20270123T000000Z
