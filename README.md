@@ -17,7 +17,6 @@ All times are Beijing time (UTC+8).
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Tue Dec 29 – 30 | [MUSA Developer Conference 2026 (MDC 2026) / MUSA 开发者大会 2026](https://aieventnow.com/e/9f5f9621a8/) | Zhongguancun International Innovation Center, Haidian / 中关村国际创新中心 | ai, hardware | ZH | ¥68 (single day) / ¥188 (two days) |
 | Tue Jan 5, 2027 | [2027 China Internet Industry Annual Conference (17th) / 2027（第十七届）中国互联网产业年会](https://news.qq.com/rain/a/20261130A0DZFJ00) | Yuanwanglou Hotel, Haidian / 北京远望楼宾馆 | ai, cloud, other | ZH | Free / 免费 |
 
 ### Next 30 days
