@@ -17,27 +17,27 @@ All times are Beijing time (UTC+8).
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Tue Jan 5, 2027 | [2027 China Internet Industry Annual Conference (17th) / 2027（第十七届）中国互联网产业年会](https://news.qq.com/rain/a/20261130A0DZFJ00) | Yuanwanglou Hotel, Haidian / 北京远望楼宾馆 | ai, cloud, other | ZH | Free / 免费 |
+| Tue Jan 5 | [2027 China Internet Industry Annual Conference (17th) / 2027（第十七届）中国互联网产业年会](https://news.qq.com/rain/a/20261130A0DZFJ00) | Yuanwanglou Hotel, Haidian / 北京远望楼宾馆 | ai, cloud, other | ZH | Free / 免费 |
 
 ### Next 30 days
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Thu Jan 14, 2027, 09:30-17:00 | [2027 Google Cloud Going Global Summit / 2027 Google Cloud 出海峰会](https://gcp.infoq.cn/summit/index.html) | Beijing / 北京 | cloud, ai, startup | ZH |  |
-| Sat Jan 16, 2027 – 17 | [2nd China International AI+ Action Conference / 第二届中国国际人工智能+行动大会](https://www.keyaction.net/ai-action-2027.html) | China National Convention Center, Beijing / 北京·国家会议中心 | ai | ZH/EN |  |
-| Sat Jan 16, 2027 – 17 | [Digital Engineering and Science Conference (DESC 2027) / 数字工程与科学会议](https://idea-global.net/DESCConference/info.aspx?itemid=858) | Beijing Chen Mao Hong Xiang Hotel, Haidian / 北京晨茂鸿祥酒店 | other | EN |  |
-| Sat Jan 16, 2027, 13:30-18:00 | [2027 Elastic Meetup Beijing / 2027 Elastic Meetup 北京站](https://bbs.csdn.net/topics/620600124) | Youth Vibe Haidian Student Employment & Entrepreneurship Center, Haidian / 海淀区大学生(青年)就业创业中心 | data, ai | ZH |  |
-| Sat Jan 16, 2027, 14:00-17:30 | [AI Memory Mini Hackathon Beijing / AI Memory Mini Hackathon 北京站（烂摊子接力赛）](https://www.tsalon.tech/events/ai-memory-hackathon-beijing/) | Haidian District, Beijing / 北京海淀（具体场地报名后公布） | ai, open-source | ZH | Free for participants (approval required); spectator ¥39.9 / 参赛票免费（需审核），围观票 ¥39.9 |
-| Tue Jan 19, 2027 – 23 | [MeckUP Beijing Hackathon 2027 / MeckUP 北京机器人黑客松 2027](https://huohuahub.com/events/event-20261219-9jp0m5) | Beijing (venue TBA) / 北京（场地待通知） | hardware, ai | ZH/EN | Free registration / 报名不限名额 |
-| Thu Jan 21, 2027 | [2027 Alibaba Cloud Database Summit / 2027 阿里云数据库峰会](https://developer.aliyun.com/article/1804987) | Beijing / 北京 | data, ai, cloud |  |  |
-| Sat Jan 23, 2027 – 24 | [TritonNext 2027 Tech Conference / 2027 TritonNext技术大会](https://www.bagevent.com/event/TritonNext2027) | Zhongguancun Conference Center, Haidian / 北京海淀区中关村国家自主创新示范区-会议中心 | ai, open-source | ZH | Free / 免费 |
+| Thu Jan 14, 09:30-17:00 | [2027 Google Cloud Going Global Summit / 2027 Google Cloud 出海峰会](https://gcp.infoq.cn/summit/index.html) | Beijing / 北京 | cloud, ai, startup | ZH |  |
+| Sat Jan 16 – 17 | [2nd China International AI+ Action Conference / 第二届中国国际人工智能+行动大会](https://www.keyaction.net/ai-action-2027.html) | China National Convention Center, Beijing / 北京·国家会议中心 | ai | ZH/EN |  |
+| Sat Jan 16 – 17 | [Digital Engineering and Science Conference (DESC 2027) / 数字工程与科学会议](https://idea-global.net/DESCConference/info.aspx?itemid=858) | Beijing Chen Mao Hong Xiang Hotel, Haidian / 北京晨茂鸿祥酒店 | other | EN |  |
+| Sat Jan 16, 13:30-18:00 | [2027 Elastic Meetup Beijing / 2027 Elastic Meetup 北京站](https://bbs.csdn.net/topics/620600124) | Youth Vibe Haidian Student Employment & Entrepreneurship Center, Haidian / 海淀区大学生(青年)就业创业中心 | data, ai | ZH |  |
+| Sat Jan 16, 14:00-17:30 | [AI Memory Mini Hackathon Beijing / AI Memory Mini Hackathon 北京站（烂摊子接力赛）](https://www.tsalon.tech/events/ai-memory-hackathon-beijing/) | Haidian District, Beijing / 北京海淀（具体场地报名后公布） | ai, open-source | ZH | Free for participants (approval required); spectator ¥39.9 / 参赛票免费（需审核），围观票 ¥39.9 |
+| Tue Jan 19 – 23 | [MeckUP Beijing Hackathon 2027 / MeckUP 北京机器人黑客松 2027](https://huohuahub.com/events/event-20261219-9jp0m5) | Beijing (venue TBA) / 北京（场地待通知） | hardware, ai | ZH/EN | Free registration / 报名不限名额 |
+| Thu Jan 21 | [2027 Alibaba Cloud Database Summit / 2027 阿里云数据库峰会](https://developer.aliyun.com/article/1804987) | Beijing / 北京 | data, ai, cloud |  |  |
+| Sat Jan 23 – 24 | [TritonNext 2027 Tech Conference / 2027 TritonNext技术大会](https://www.bagevent.com/event/TritonNext2027) | Zhongguancun Conference Center, Haidian / 北京海淀区中关村国家自主创新示范区-会议中心 | ai, open-source | ZH | Free / 免费 |
 
 ### Later
 
 | When | Event | Where | Topics | Lang | Price |
 |---|---|---|---|---|---|
-| Fri Feb 26, 2027, 10:00-20:00 | [Mamba Meets Beijing Hackathon / Mamba Meets Beijing 黑客松](https://luma.com/mamba-meets-beijing) | TBC, Beijing / 北京（地点待定） | web, ai | EN | Free / 免费 |
-| Thu Mar 18, 2027 – 20 | [AI Show 2027: 3rd Beijing International AI Application & Robotics Expo / 2027第三届北京国际人工智能应用与机器人创新博览会](https://www.cndsw.com.cn/exhibition/109320.html) | China International Exhibition Center (Chaoyang Hall), Chaoyang / 中国国际展览中心朝阳馆 | ai, hardware | ZH |  |
+| Fri Feb 26, 10:00-20:00 | [Mamba Meets Beijing Hackathon / Mamba Meets Beijing 黑客松](https://luma.com/mamba-meets-beijing) | TBC, Beijing / 北京（地点待定） | web, ai | EN | Free / 免费 |
+| Thu Mar 18 – 20 | [AI Show 2027: 3rd Beijing International AI Application & Robotics Expo / 2027第三届北京国际人工智能应用与机器人创新博览会](https://www.cndsw.com.cn/exhibition/109320.html) | China International Exhibition Center (Chaoyang Hall), Chaoyang / 中国国际展览中心朝阳馆 | ai, hardware | ZH |  |
 <!-- EVENTS:END -->
 
 ## Add an event · 添加活动
